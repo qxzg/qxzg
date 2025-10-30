@@ -1,6 +1,6 @@
 <p>
   <h1 align="center">
-    <b>Hi there, I'm <a href="https://github.com/qxzg">QXZG</a> 👋</b>
+    <b>Hi there, I'm <a href="https://github.com/qxzg">Hale Sun</a> 👋</b>
   </h1>
 </p>
 <p align="center">
